@@ -17,8 +17,8 @@ host is this firmware, running on a Heltec Wireless Tracker (ESP32-S3).
 
 - `jvitkauskas/cardputer-synth-rescue` — the USB-host / JieLi-loader / dump / writer flow
   (`uboot_host`, `usbkey`, `jl`, `writer`, `mflr_loader`, `rescue_blob`).
-- The aziz `esp32-bridge` board notes for the Heltec Wireless Tracker V1.1 panel: ST7735S
-  80×160, CS38 DC40 RST39 SCK41 MOSI42, backlight GPIO21, Vext GPIO3, `INITR_MINI160x80_PLUGIN`.
+- Heltec Wireless Tracker V1.1 panel notes: ST7735S 80×160, CS38 DC40 RST39 SCK41 MOSI42,
+  backlight GPIO21, Vext GPIO3, `INITR_MINI160x80_PLUGIN`.
 - Heltec's own ST7735 examples for the init stream; the LCD driver here uses the Adafruit
   ST7735 path (`initR(INITR_MINI160x80_PLUGIN)`, rotation 1) because the raw verbatim stream
   showed garbage on this board.
