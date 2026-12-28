@@ -1,0 +1,5 @@
+# Heltec Wireless Tracker V1.1: the app stays below 0x180000, where the
+# firmware stashes the 1 MiB dump of the unit's flash.
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xF000,  0x1000,
+factory,  app,  factory, 0x10000, 0x170000,
